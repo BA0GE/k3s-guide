@@ -1,0 +1,61 @@
+site_name: K3s 全面实战教程
+site_description: 从零开始构建生产级 K3s 集群的系统性指南
+site_author: Trae Assistant
+repo_url: https://github.com/USERNAME/k3s-guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  palette:
+    # 浅色模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到深色模式
+    # 深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换到浅色模式
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+
+nav:
+  - 首页: index.md
+  - 0. 概念与思路: 00-intro.md
+  - 1. K3s 基础部署: 01-installation.md
+  - 2. 容器镜像管理: 02-image-management.md
+  - 3. 工作负载部署: 03-workloads.md
+  - 4. 集群网络配置: 04-network.md
+  - 5. Tailscale 集成: 05-tailscale.md
+  - 6. 高级配置: 06-advanced.md
+  - 7. 安全加固: 07-security.md
+  - 8. 性能调优: 08-performance.md
+  - 9. 备份恢复: 09-backup.md
+  - 10. 测试验证: 10-testing.md

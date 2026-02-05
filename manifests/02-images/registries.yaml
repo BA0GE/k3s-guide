@@ -1,0 +1,12 @@
+mirrors:
+  "docker.io":
+    endpoint:
+      - "https://docker.m.daocloud.io"
+      - "https://mirror.ccs.tencentyun.com"
+configs:
+  "registry.example.com":
+    auth:
+      username: "admin"
+      password: "password123"
+    tls:
+      insecure_skip_verify: true
